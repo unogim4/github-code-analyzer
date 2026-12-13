@@ -7,8 +7,6 @@
 
 GitHub 저장소를 분석하여 개발자의 코딩 실력을 평가하고 맞춤형 문제를 생성하는 고급 코드 평가 플랫폼입니다.
 
-![CodeAnalyzer Demo](https://via.placeholder.com/800x400/2563eb/ffffff?text=CodeAnalyzer+Screenshot)
-
 실제 실행화면
 
 <img width="1372" alt="Image" src="https://github.com/user-attachments/assets/9752854f-fc06-436a-999d-7f517943c594" />
